@@ -1,0 +1,21 @@
+side,export,stimulus,subtype,channel,contacts,n,hits,coverage
+FL,standard,Light,dorsal gamma,combined,5,147,69,0.46938775510204084
+FL,standard,Light,alpha/beta,combined,5,911,0,0.0
+FL,standard,Odour,dorsal gamma,combined,5,147,3,0.02040816326530612
+FL,standard,Odour,alpha/beta,combined,5,911,598,0.6564215148188803
+FR,standard,Light,dorsal gamma,combined,5,148,66,0.44594594594594594
+FR,standard,Light,alpha/beta,combined,5,860,0,0.0
+FR,standard,Odour,dorsal gamma,combined,5,148,0,0.0
+FR,standard,Odour,alpha/beta,combined,5,860,598,0.6953488372093023
+ML,shared,Light,dorsal gamma,combined,5,99,29,0.29292929292929293
+ML,shared,Light,alpha/beta,combined,5,885,0,0.0
+ML,shared,Odour,dorsal gamma,combined,5,99,0,0.0
+ML,shared,Odour,alpha/beta,combined,5,885,634,0.7163841807909604
+MR,shared,Light,dorsal gamma,combined,5,107,37,0.34579439252336447
+MR,shared,Light,alpha/beta,combined,5,925,1,0.001081081081081081
+MR,shared,Odour,dorsal gamma,combined,5,107,0,0.0
+MR,shared,Odour,alpha/beta,combined,5,925,647,0.6994594594594594
+HR,shared,Light,dorsal gamma,combined,5,99,38,0.3838383838383838
+HR,shared,Light,alpha/beta,combined,5,889,0,0.0
+HR,shared,Odour,dorsal gamma,combined,5,99,0,0.0
+HR,shared,Odour,alpha/beta,combined,5,889,587,0.6602924634420697

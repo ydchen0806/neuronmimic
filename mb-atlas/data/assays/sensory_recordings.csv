@@ -1,0 +1,5 @@
+stimulus,subtype,spike,excitation,inhibition_only,no_response,hits,n,fraction
+Light,dorsal gamma,5,9,2,8,14,24,0.5833333333333334
+Light,alpha/beta,0,0,0,22,0,22,0.0
+Odour,dorsal gamma,0,1,42,17,1,60,0.016666666666666666
+Odour,alpha/beta,3,20,21,11,23,55,0.41818181818181815

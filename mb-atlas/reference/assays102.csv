@@ -1,0 +1,103 @@
+case,measure,value,units,scope
+A01,comparable,50.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A01,excluded,25.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A01,expected_direction,50.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A01,tie,0.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A01,opposite,0.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A01,relay_loss_min,86.85714285714286,percent,"5 sides, contacts >= 5"
+A01,relay_loss_max,96.66666666666669,percent,"5 sides, contacts >= 5"
+A02,comparable,50.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A02,excluded,25.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A02,expected_direction,48.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A02,tie,2.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A02,opposite,0.0,settings,5 sides of 3 flies x 5 rates x 3 gains
+A02,relay_loss_min,8.966327329678931,percent,"5 sides, contacts >= 5"
+A02,relay_loss_max,14.90552192258301,percent,"5 sides, contacts >= 5"
+A02,disconnected_on_all_sides,23.0,routes,95 olfactory routes
+A03,Light_dorsal gamma,14.0,excited stimulus-cell pairs,24 pairs
+A03,Light_alpha/beta,0.0,excited stimulus-cell pairs,22 pairs
+A03,Odour_dorsal gamma,1.0,excited stimulus-cell pairs,60 pairs
+A03,Odour_alpha/beta,23.0,excited stimulus-cell pairs,55 pairs
+A03,both_directions,5.0,sides,"5 sides, 3 flies"
+A04,Dye,0.2662487955804584,mean normalized RMSE,"3 held-out sites, 35 bins per site"
+A04,Graph,0.1519421869225397,mean normalized RMSE,"3 held-out sites, 35 bins per site"
+A04,Graph3,0.1569589804459337,mean normalized RMSE,"3 held-out sites, 35 bins per site"
+A04,Skeleton,0.1546869523699176,mean normalized RMSE,"3 held-out sites, 35 bins per site"
+A05,isopotential_frozen,5.168496113496511,mean RMSE mV,"4 test cells, 0-230 ms"
+A05,native_frozen,3.6436086858565986,mean RMSE mV,"4 test cells, 0-230 ms"
+A05,template_train,3.6580495151274626,mean RMSE mV,"4 test cells, 0-230 ms"
+A05,better_than_point,3.0,cells,"4 test cells, no individualized gain"
+A05,calibrated_Cable,1.389893105216364,mean RMSE mV,"4 test cells, held-out sweeps, 50-230 ms"
+A05,calibrated_OtherSix,1.423670999565364,mean RMSE mV,"4 test cells, held-out sweeps, 50-230 ms"
+A05,calibrated_RC,2.209315690849575,mean RMSE mV,"4 test cells, held-out sweeps, 50-230 ms"
+A05,calibrated_Reference,1.2973554172619872,mean RMSE mV,"4 test cells, held-out sweeps, 50-230 ms"
+A05,calibrated_TwoRC,1.3163955920947665,mean RMSE mV,"4 test cells, held-out sweeps, 50-230 ms"
+A06,intact,1095.0,KC relays,"4 sides of 2 flies, contacts >= 5"
+A06,after_MVP2_cut,752.0,KC relays,"4 sides of 2 flies, contacts >= 5"
+A06,intact,448.0,KC relays,"4 sides of 2 flies, contacts >= 10"
+A06,after_MVP2_cut,231.0,KC relays,"4 sides of 2 flies, contacts >= 10"
+A07,4A CS+,-16.372,index point difference,"group means, block minus driver"
+A07,4A CS-,-12.174000000000003,index point difference,"group means, block minus driver"
+A07,4B CS+,-0.32333333333333414,index point difference,"group means, block minus driver"
+A07,4B CS-,-3.1000000000000014,index point difference,"group means, block minus driver"
+A07,shared_role,212.0,common KC relays,"4 sides of 2 flies, contacts >= 5"
+A07,shared_role,56.0,common KC relays,"4 sides of 2 flies, contacts >= 10"
+A08,DM1_lPN,60.32608695652173,percent loss,"5 sides pooled, 50 Hz, contacts >= 5, weights halved"
+A08,DM2_lPN,22.093023255813947,percent loss,"5 sides pooled, 50 Hz, contacts >= 5, weights halved"
+A08,DM1_lPN,47.78012684989429,percent loss,"5 sides pooled, 100 Hz, contacts >= 5, weights halved"
+A08,DM2_lPN,10.489014883061653,percent loss,"5 sides pooled, 100 Hz, contacts >= 5, weights halved"
+A08,DM1_lPN,41.110889906430415,percent loss,"5 sides pooled, 150 Hz, contacts >= 5, weights halved"
+A08,DM2_lPN,10.640216411181258,percent loss,"5 sides pooled, 150 Hz, contacts >= 5, weights halved"
+A08,DM1_lPN,58.00000000000001,percent loss,"5 sides pooled, 50 Hz, contacts >= 10, weights halved"
+A08,DM2_lPN,1.8867924528301994,percent loss,"5 sides pooled, 50 Hz, contacts >= 10, weights halved"
+A08,DM1_lPN,47.64565043894653,percent loss,"5 sides pooled, 100 Hz, contacts >= 10, weights halved"
+A08,DM2_lPN,4.901960784313719,percent loss,"5 sides pooled, 100 Hz, contacts >= 10, weights halved"
+A08,DM1_lPN,40.22140221402214,percent loss,"5 sides pooled, 150 Hz, contacts >= 10, weights halved"
+A08,DM2_lPN,4.656788630178388,percent loss,"5 sides pooled, 150 Hz, contacts >= 10, weights halved"
+A08,greater_DM1_loss,6.0,settings,3 rates x 2 thresholds
+A09,spike,0.42598190219484017,average precision,"retrospective rank, 14/106 positive"
+A09,spike,23.50680781723762,RMSE pp,hold out stimulation groups for fraction calibration
+A09,spike,-44.89100185528758,mean bias pp,14 responder types
+A09,peak,0.6147090742441146,average precision,"retrospective rank, 14/106 positive"
+A09,peak,21.789216424029746,RMSE pp,hold out stimulation groups for fraction calibration
+A09,peak,-33.35188260720665,mean bias pp,14 responder types
+A09,reserve,0.622421996242751,average precision,"retrospective rank, 14/106 positive"
+A09,reserve,23.683375820389525,RMSE pp,hold out stimulation groups for fraction calibration
+A09,reserve,-41.09422065722788,mean bias pp,14 responder types
+A09,published,0.721520120340875,average precision,"retrospective rank, 14/106 positive"
+A09,published,18.91469516581955,RMSE pp,hold out stimulation groups for fraction calibration
+A09,published,-25.5095898368982,mean bias pp,14 responder types
+A10,positive_animal_slopes,6.0,flies,7 flies
+A10,mean,1.88766459,Hz per 10x light intensity,"t interval, 7 flies"
+A10,CI_low,0.07508897383722779,Hz per 10x light intensity,"t interval, 7 flies"
+A10,CI_high,3.700240206162772,Hz per 10x light intensity,"t interval, 7 flies"
+A10,t_test,0.04359158983138802,two-sided P,"7 flies, exploratory sensitivity"
+A10,sign_test,0.125,two-sided P,"7 flies, exploratory sensitivity"
+A10,sign_flip_mean,0.0625,two-sided P,"7 flies, exploratory sensitivity"
+A10,strict,505.0,draws,"512 draws, E2 frequency over 4 nonzero drive levels"
+A10,at least one decrease,4.0,draws,"512 draws, E2 frequency over 4 nonzero drive levels"
+A10,tie without reversal,3.0,draws,"512 draws, E2 frequency over 4 nonzero drive levels"
+A10,positive_overall_slope,512.0,draws,"512 draws, E2 vs log10(drive)"
+A10,with_feedback_removed,0.0,rhythmic outputs,"512 draws, drive 250"
+A11,flexor_input_0,0.0,rhythmic outputs,1024 draws per input
+A11,flexor_input_1,0.0,rhythmic outputs,1024 draws per input
+A11,any_rhythm,0.0,settings with a rhythmic motor output,"36 settings, 9 outputs"
+A12,peak_time,326.0,ms,assumed positive final edge
+A12,peak_voltage,0.8460724402863148,mV,negative trace is algebraic sign reversal
+A13,serial_minimum,7.0,directions,7 directions across 4 specimens
+A13,LAL051_product,7.0,directions,7 directions across 4 specimens
+A13,ratio_min,10.26539100442551,fold,7 primary directions
+A13,ratio_max,26.108519159991346,fold,7 primary directions
+A14,auroc,0.5284818683544743,AUROC,"wt, 453/10119 indirect pairs"
+A14,low,0.4725145567852427,AUROC,"wt, 453/10119 indirect pairs"
+A14,high,0.5838990505838692,AUROC,"wt, 453/10119 indirect pairs"
+A14,auroc,0.5079205391076619,AUROC,"unc31, 135/3614 indirect pairs"
+A14,low,0.409649940809581,AUROC,"unc31, 135/3614 indirect pairs"
+A14,high,0.6038172605414452,AUROC,"unc31, 135/3614 indirect pairs"
+A15,direct_mean,0.0774552976804425,signal correlation,"mouse visual cortex, existing analysis subset"
+A15,value,0.0052973189382978,correlation difference,"match common neighbours = True, 299016 dependent comparisons"
+A15,low,-0.0013661072801413,correlation difference,"match common neighbours = True, 299016 dependent comparisons"
+A15,high,0.011960745156737,correlation difference,"match common neighbours = True, 299016 dependent comparisons"
+A15,value,0.0102592794770915,correlation difference,"match common neighbours = False, 3177968 dependent comparisons"
+A15,low,0.0040427169441432,correlation difference,"match common neighbours = False, 3177968 dependent comparisons"
+A15,high,0.0164758420100397,correlation difference,"match common neighbours = False, 3177968 dependent comparisons"

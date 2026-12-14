@@ -1,0 +1,9 @@
+method,block,n,unique,baseline_match,post_match,observed_sw,predicted_sw,matched_sw,exact_transition
+kc_spikes,I,151,151,125,112,24,26,6,4
+kc_spikes,P,151,151,125,105,47,51,27,18
+linear,I,151,151,120,112,24,11,1,1
+linear,P,151,151,120,105,47,23,14,10
+relays,I,151,148,94,90,24,1,0,0
+relays,P,151,148,94,91,47,1,1,1
+simulation,I,151,151,151,151,24,24,24,24
+simulation,P,151,151,151,151,47,47,47,47

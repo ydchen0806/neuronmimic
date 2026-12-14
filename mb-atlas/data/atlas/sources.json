@@ -1,0 +1,44 @@
+[
+  {
+    "file": "classification.csv.gz",
+    "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/classification.csv.gz",
+    "bytes": 934402,
+    "sha256": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663"
+  },
+  {
+    "file": "consolidated_cell_types.csv.gz",
+    "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/consolidated_cell_types.csv.gz",
+    "bytes": 901707,
+    "sha256": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d"
+  },
+  {
+    "file": "connectome-weights-male-cns-v0.9-minconf-0.5.feather",
+    "url": "https://storage.googleapis.com/flyem-male-cns/v0.9/connectome-data/flat-connectome/connectome-weights-male-cns-v0.9-minconf-0.5.feather",
+    "bytes": 1102276498,
+    "sha256": "6514269a6168a548ec2f6910762b35d11e8626b66c20f54632ffe985e7f74547"
+  },
+  {
+    "file": "body-annotations-male-cns-v0.9-minconf-0.5.feather",
+    "url": "https://storage.googleapis.com/flyem-male-cns/v0.9/connectome-data/flat-connectome/body-annotations-male-cns-v0.9-minconf-0.5.feather",
+    "bytes": 12900778,
+    "sha256": "03cca8d1e667353f75f7674fb7d6b3a9e22e5b04b089865127407a5c38816cda"
+  },
+  {
+    "file": "connections_no_threshold.csv.gz",
+    "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections_no_threshold.csv.gz",
+    "sha256": "e40e028b47f9bfc9b6b5a8da534be307eaded1f716b9a39e2c4a586c9f7fc67e",
+    "bytes": 212093967
+  },
+  {
+    "file": "connections_princeton_no_threshold.csv.gz",
+    "url": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections_princeton_no_threshold.csv.gz",
+    "sha256": "62c2e562a7470bfd32cbb98e36af3daa607ba0822b37223b34f2aa45250a920e",
+    "bytes": 275679780
+  },
+  {
+    "file": "hemibrain.tar.gz",
+    "url": "https://storage.googleapis.com/hemibrain/v1.2/exported-traced-adjacencies-v1.2.tar.gz",
+    "sha256": "07d8946eb0c4e3a5cb23d5769c9817847494f9fcadbc0ca239eed7bbd5555cf7",
+    "bytes": 45872577
+  }
+]
